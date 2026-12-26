@@ -23,6 +23,8 @@ var errorLineCorpus = []string{
 	"SEVERE: connection lost",
 	"E0806 14:55:55.980915       1 fsHandler.go:121] failed to collect",
 	"F0806 14:55:55.980915       1 main.go:1] fatal",
+	"E20261224 14:55:55.980915     1 server.cc:121] cannot bind",
+	"F20261224 14:55:55.980915     1 server.cc:130] Check failed: ok",
 	"[2026-09-28 09:58:00.046 ERR] [MalwareBlocker] Error creating",
 	"[09:58:00 FTL] Shutting down",
 	"[ERROR] bracketed",
